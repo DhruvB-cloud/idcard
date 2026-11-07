@@ -6,7 +6,7 @@ My personal portfolio and resume site, built from scratch with plain HTML, CSS a
 
 ## What's on it
 
-- **Projects:** FridgeChef (Python, Kivy, Flask on Google Cloud Run), AppHub (Cloudflare Workers, D1, KV) and BookBuds (native Android in Java), each with a "What I built" popup
+- **Projects:** FridgeChef (Python, Kivy, Flask on Google Cloud Run), Food Label Scanner (FastAPI, Claude API, Supabase), QR Painter (JavaScript + Spring Boot API), AppHub (Cloudflare Workers, D1, KV), BookBuds (native Android in Java) and Digital Diwali (JavaScript web game), each with a "What I built" popup
 - **Experience** at Mooments, plus education
 - **Skills:** only the ones my projects use
 - **Beyond code:** workshops, events and community work

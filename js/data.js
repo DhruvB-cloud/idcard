@@ -26,9 +26,9 @@ const SITE = {
     openToWork: true,                                      // true = shows the green pill; false hides it
     // Words that the hero banner "types" one after another - all say the same thing from different angles
     roles: ["Full Stack Developer", "Python & Java Developer", "Product-minded Engineer"],
-    // The pitch under your name: what you were, what you are now, and the proof (4 apps)
+    // The pitch under your name: what you were, what you are now, and the proof (6 apps)
     tagline: "3+ years as a Product Manager at a startup taught me what to build. Now I build it myself: " +
-             "I've built and shipped four apps end to end, three of them full stack with APIs and databases in the cloud."
+             "I've built and shipped six apps end to end, four of them full stack with APIs and databases in the cloud."
   },
 
   // ---------- "About me" paragraphs + the number counters beside them ----------
@@ -37,14 +37,14 @@ const SITE = {
     "<strong>Associate Product Manager at Mooments</strong>, I wrote API specifications, mapped system workflows and " +
     "worked daily with engineers to take features from idea to production.",
     "Working that close to engineering made me want to build, not just plan. Since then I've designed, coded and " +
-    "shipped <strong>four apps of my own</strong> in Python, Java and JavaScript, each with its own database, three of " +
-    "them with cloud backends. My product background is my edge: I think about the user, the requirement and the " +
+    "shipped <strong>six apps of my own</strong> in Python, Java and JavaScript, four of them full stack with cloud " +
+    "backends and databases. My product background is my edge: I think about the user, the requirement and the " +
     "edge cases before I write the first line of code."
   ],
   // Each counter animates from 0 up to "value" when it scrolls into view. Only numbers you can back up!
   stats: [
     { value: 3,  suffix: "+", label: "Years in product at a tech startup" },   // "+" is added after the number
-    { value: 4,  suffix: "",  label: "Apps designed, built and shipped end to end" },
+    { value: 6,  suffix: "",  label: "Apps designed, built and shipped end to end" },
     { value: 43, suffix: "",  label: "Automated tests in FridgeChef" }
   ],
 
@@ -71,6 +71,22 @@ const SITE = {
         { label: "View code", url: "https://github.com/DhruvB-cloud/FridgeChef" },
         { label: "Download the app", url: "https://app-hub.dhruvdoit.workers.dev" }
       ]
+    },
+    {
+      name: "Food Label Scanner",
+      tagline: "Photograph the ingredients list on any packaged food and get a plain-language breakdown of what's inside.",
+      highlight: "FastAPI + Claude vision API · Supabase cache · Cloud Run",
+      image: "assets/food-label-scanner.jpg",              // Results screen: colour-coded composition bar and ingredient blocks
+      built: [
+        "<b>Python FastAPI</b> backend: a phone photo of the label goes to the <b>Claude API (vision)</b>, which returns structured JSON that the server checks before using.",
+        "Estimates each ingredient's share from the label order, any printed percentages and the nutrition table, then compares sugar, sodium and fat with daily reference limits and suggests rough exercise.",
+        "<b>Supabase (PostgreSQL)</b> caches every result by photo fingerprint and ingredient hash, so repeat scans cost nothing, plus an additives table with plain-language explanations and red flags.",
+        "Cost and security controls: API keys kept on the server, a per-visitor daily scan limit, image compression before upload and no secrets in the frontend.",
+        "Packaged with <b>Docker</b> and deployed on <b>Google Cloud Run</b>; mobile-first interface with camera capture."
+      ],
+      tags: ["Python", "FastAPI", "Claude API", "Supabase", "Docker", "Cloud Run"],
+      links: [],                                            // Private code, no public link yet
+      note: "Source code available on request"
     },
     {
       name: "QR Painter",
@@ -118,6 +134,23 @@ const SITE = {
       tags: ["Java", "Android", "Room / SQLite", "Media playback"],
       links: [],                                            // Private repo - add a link here if you make it public
       note: "Source code available on request"             // Small grey line shown when there are no links
+    },
+    {
+      name: "Digital Diwali",
+      tagline: "A smoke-free Diwali: light virtual firecrackers under a starry sky and watch the air quality and noise react.",
+      highlight: "Plain JavaScript · live AQI from a public API · Web Audio sound",
+      image: "assets/digital-diwali.jpg",
+      built: [
+        "Single-page game in plain <b>JavaScript</b> and <b>HTML canvas</b> (no build step): eight crackers with their own effects, plus a pyro stick that lets you write in the air with fire.",
+        "Pulls the visitor's live <b>AQI</b> from the <b>Open-Meteo API</b> (with a Delhi fallback); every burst raises the AQI and hazes the sky, with a live noise meter.",
+        "Synthesised firecracker sounds with the <b>Web Audio API</b>; works with mouse and touch on phones.",
+        "Share buttons using the <b>Web Share API</b>, and search and sharing setup: Open Graph cards, JSON-LD, sitemap and Google Search Console."
+      ],
+      tags: ["JavaScript", "Canvas", "Web Audio", "REST API", "SEO"],
+      links: [
+        { label: "Play it live", url: "https://dhruvb-cloud.github.io/Digital-Diwali/" },
+        { label: "View code", url: "https://github.com/DhruvB-cloud/Digital-Diwali" }
+      ]
     }
   ],
   // Older, smaller projects shown as a compact list under the featured ones.
@@ -193,6 +226,9 @@ const SITE = {
       items: [
         { name: "Spring Boot",        icon: "devicon-spring-plain" },
         { name: "Flask",              icon: "devicon-flask-original" },
+        { name: "FastAPI",            icon: "devicon-fastapi-plain" },
+        { name: "Claude API (LLMs)",  icon: "" },
+        { name: "Supabase",           icon: "" },
         { name: "REST APIs",          icon: "" },
         { name: "Docker",             icon: "devicon-docker-plain" },
         { name: "Google Cloud Run",   icon: "devicon-googlecloud-plain" },
@@ -238,7 +274,7 @@ const SITE = {
     {
       type: "Workshop",
       title: "Art Workshops",
-      org: "Communintie",
+      org: "Community",
       text: "Taught glass painting, clay modelling and other art techniques to beginners.",
       impact: "60+ attendees and more connections made",             // A short highlight shown in bold (leave "" to hide)
       image: "assets/glass-painting.jpg"                      // Stock photo from Unsplash (free licence)
