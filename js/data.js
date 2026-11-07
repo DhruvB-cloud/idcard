@@ -85,8 +85,10 @@ const SITE = {
         "Packaged with <b>Docker</b> and deployed on <b>Google Cloud Run</b>; mobile-first interface with camera capture."
       ],
       tags: ["Python", "FastAPI", "Claude API", "Supabase", "Docker", "Cloud Run"],
-      links: [],                                            // Private code, no public link yet
-      note: "Source code available on request"
+      links: [
+        { label: "Open live site", url: "https://food-label-scanner-847387196162.asia-southeast1.run.app/" }  // The deployed scanner (Cloud Run)
+      ],
+      note: "Access code and source code available on request: email me"   // Small grey line shown next to the button
     },
     {
       name: "QR Painter",
