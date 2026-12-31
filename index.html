@@ -6,6 +6,8 @@
   <title>Dhruv Bisht | Full Stack Developer</title>     <!-- Text on the browser tab and the blue link in Google results -->
   <meta name="description" content="Dhruv Bisht, Full Stack Developer in Hyderabad with 3+ years of product management experience. Six apps built end to end in Python, Java and JavaScript."> <!-- The summary Google shows under your link -->
   <meta name="author" content="Dhruv Bisht">            <!-- Who made the page -->
+  <meta name="robots" content="index, follow, max-image-preview:large"> <!-- Search engines may list the page, follow its links and show the big preview picture -->
+  <link rel="canonical" href="https://dhruvb-cloud.github.io/idcard/"> <!-- The ONE official address of this page, so Google doesn't count copies (e.g. ...idcard/index.html) separately -->
 
   <!-- Open Graph tags: control the preview card when your link is shared on LinkedIn / WhatsApp.
        Link previews need FULL web addresses (https://...), so these point at the future GitHub Pages address -->
@@ -14,7 +16,20 @@
   <meta property="og:type" content="website">           <!-- Tells LinkedIn this is a website (not an article/video) -->
   <meta property="og:url" content="https://dhruvb-cloud.github.io/idcard/">             <!-- The site's public address (repo "idcard" -> /idcard/) -->
   <meta property="og:image" content="https://dhruvb-cloud.github.io/idcard/assets/og-image.png"> <!-- Preview picture (1200 x 630 px) -->
+  <meta property="og:image:width" content="1200">       <!-- The picture's width, so LinkedIn can draw the card before the picture arrives -->
+  <meta property="og:image:height" content="630">       <!-- ...and its height -->
+  <meta property="og:image:alt" content="Dhruv Bisht, Full Stack Developer: portfolio and resume"> <!-- Describes the picture for people who can't see it -->
+  <meta property="og:site_name" content="Dhruv Bisht">  <!-- The site's name, shown small above the preview title -->
+  <meta property="og:locale" content="en_IN">            <!-- Written in English, for India -->
   <meta name="twitter:card" content="summary_large_image"> <!-- Same big preview card on X/Twitter -->
+
+  <!-- Structured data (JSON-LD), added 31 Dec 2026: the same facts as the page, in a fixed format that Google and AI tools
+       (ChatGPT, Claude, Perplexity...) read like a form. Most of this page is drawn by JavaScript from js/data.js, which many
+       of those tools never run, so this block (and the <noscript> summary at the top of <main>) is how they learn who you are.
+       It says: this is the profile page of Dhruv Bisht, a Full Stack Developer in Hyderabad, VIT graduate, at Mooments,
+       who knows these skills and built these six projects. No email or phone number on purpose (spam robots read this too).
+       If you change data.js (a new job, a new project), change the same fact here. JSON allows no comments, so they are here. -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","@id":"https://dhruvb-cloud.github.io/idcard/#page","url":"https://dhruvb-cloud.github.io/idcard/","name":"Dhruv Bisht | Full Stack Developer","inLanguage":"en","mainEntity":{"@id":"https://dhruvb-cloud.github.io/idcard/#me"},"hasPart":{"@id":"https://dhruvb-cloud.github.io/idcard/#projects"}},{"@type":"Person","@id":"https://dhruvb-cloud.github.io/idcard/#me","name":"Dhruv Bisht","jobTitle":"Full Stack Developer","description":"Full Stack Developer in Hyderabad, India, with 3+ years as an Associate Product Manager at a tech startup. Has built and shipped six apps end to end in Python, Java and JavaScript, three of them full stack with cloud APIs and databases.","url":"https://dhruvb-cloud.github.io/idcard/","image":"https://dhruvb-cloud.github.io/idcard/assets/photo.jpg","address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressCountry":"IN"},"worksFor":{"@type":"Organization","name":"Mooments"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Vellore Institute of Technology","address":"Vellore, India"},"knowsAbout":["Python","Java","JavaScript","SQL","HTML and CSS","Spring Boot","Flask","FastAPI","Claude API (LLMs)","Supabase","REST APIs","Docker","Google Cloud Run","Cloudflare Workers","PostgreSQL","SQLite","Android","Kivy","Git and GitHub","GitHub Actions","Automated testing","API design","Product management","Agile / Scrum"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"B.Tech, Computer Science and Engineering (Specialisation in IoT), 2019-2023","credentialCategory":"degree","recognizedBy":{"@type":"CollegeOrUniversity","name":"Vellore Institute of Technology"}},{"@type":"EducationalOccupationalCredential","name":"Java (Gold)","credentialCategory":"badge","recognizedBy":{"@type":"Organization","name":"HackerRank"}},{"@type":"EducationalOccupationalCredential","name":"SQL (Gold)","credentialCategory":"badge","recognizedBy":{"@type":"Organization","name":"HackerRank"}}],"sameAs":["https://www.linkedin.com/in/dhruvbisht","https://github.com/DhruvB-cloud"]},{"@type":"ItemList","@id":"https://dhruvb-cloud.github.io/idcard/#projects","name":"Projects built by Dhruv Bisht","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"FridgeChef","description":"Android app in Python and Kivy that tells you what you can cook from what's already in your fridge: inventory with expiry dates, recipe matching, a cooking calendar and streaks.","applicationCategory":"LifestyleApplication","operatingSystem":"Android","url":"https://github.com/DhruvB-cloud/FridgeChef","creator":{"@id":"https://dhruvb-cloud.github.io/idcard/#me"}}},{"@type":"ListItem","position":2,"item":{"@type":"WebApplication","name":"Food Label Scanner","description":"Photograph the ingredients list on a packaged food and get a plain-language breakdown of what's inside. FastAPI backend with the Claude API and Supabase, deployed on Google Cloud Run.","applicationCategory":"HealthApplication","operatingSystem":"Any (web browser)","creator":{"@id":"https://dhruvb-cloud.github.io/idcard/#me"}}},{"@type":"ListItem","position":3,"item":{"@type":"WebApplication","name":"QR Painter","description":"Turns any link into a QR code you can colour in, with a live view counter powered by a Java Spring Boot API.","applicationCategory":"DesignApplication","operatingSystem":"Any (web browser)","url":"https://dhruvb-cloud.github.io/qr-painter/","creator":{"@id":"https://dhruvb-cloud.github.io/idcard/#me"}}},{"@type":"ListItem","position":4,"item":{"@type":"WebApplication","name":"AppHub","description":"A mini app store on Cloudflare Workers, D1 and KV: friends download Android apps from GitHub releases and send feedback with screenshots.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","url":"https://app-hub.dhruvdoit.workers.dev","creator":{"@id":"https://dhruvb-cloud.github.io/idcard/#me"}}},{"@type":"ListItem","position":5,"item":{"@type":"SoftwareApplication","name":"BookBuds","description":"An audiobook player for Android, built natively in Java with a Room database, background playback, bookmarks and a home-screen widget.","applicationCategory":"MultimediaApplication","operatingSystem":"Android","creator":{"@id":"https://dhruvb-cloud.github.io/idcard/#me"}}},{"@type":"ListItem","position":6,"item":{"@type":"WebApplication","name":"Digital Diwali","description":"A smoke-free Diwali in the browser: light virtual firecrackers under a starry sky and watch the live air quality (AQI) and noise react.","applicationCategory":"GameApplication","operatingSystem":"Any (web browser)","url":"https://dhruvb-cloud.github.io/Digital-Diwali/","creator":{"@id":"https://dhruvb-cloud.github.io/idcard/#me"}}}]}]}</script>
 
   <!-- Favicon = the tiny icon on the browser tab. This one is drawn with inline SVG code, so no image file is needed -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%236366f1'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'>DB</text></svg>">
@@ -91,6 +106,32 @@
   </header>
 
   <main id="main">                                       <!-- <main> wraps the unique content of the page -->
+
+    <!-- Added 31 Dec 2026: <noscript> is shown ONLY when JavaScript doesn't run. Most of this page is drawn by JavaScript
+         from js/data.js, and many search and AI crawlers don't run it, so this short plain-text resume is what they read.
+         Keep it in step with data.js. -->
+    <noscript>
+      <section class="section"><div class="container">  <!-- the same width and spacing as the other sections -->
+        <h2>Dhruv Bisht: Full Stack Developer, Hyderabad, India</h2> <!-- who and where -->
+        <p>3+ years as a Product Manager at a startup taught me what to build. Now I build it myself: I've built and shipped six apps end to end in Python, Java and JavaScript, three of them full stack with APIs and databases in the cloud.</p> <!-- the pitch -->
+        <h3>Projects</h3>                                <!-- the six apps -->
+        <ul>
+          <li><b>FridgeChef</b>: an Android app in Python and Kivy that tells you what you can cook from what's in your fridge (58 automated tests). <a href="https://github.com/DhruvB-cloud/FridgeChef">Code</a></li>
+          <li><b>Food Label Scanner</b>: photograph a packaged food's ingredients list and get a plain-language breakdown; FastAPI, the Claude API, Supabase, Google Cloud Run.</li>
+          <li><b>QR Painter</b>: a QR code you can colour in, with a view counter from my own Java Spring Boot API. <a href="https://dhruvb-cloud.github.io/qr-painter/">Live site</a></li>
+          <li><b>AppHub</b>: my mini app store on Cloudflare Workers, D1 and KV, where friends download my apps and send feedback. <a href="https://app-hub.dhruvdoit.workers.dev">Live site</a></li>
+          <li><b>BookBuds</b>: an audiobook player for Android, native Java with a Room database and background playback.</li>
+          <li><b>Digital Diwali</b>: a smoke-free Diwali in the browser, with live air quality (AQI) and Web Audio sound. <a href="https://dhruvb-cloud.github.io/Digital-Diwali/">Play it</a></li>
+        </ul>
+        <h3>Experience and education</h3>                <!-- jobs, then the degree -->
+        <ul>
+          <li>Associate Product Manager, Mooments, Hyderabad (Aug 2023 - present); Trainee Intern (May - Aug 2023)</li>
+          <li>B.Tech, Computer Science &amp; Engineering (IoT), Vellore Institute of Technology, 2019 - 2023</li>
+        </ul>
+        <p><b>Skills:</b> Python, Java, JavaScript, SQL, Spring Boot, FastAPI, Flask, REST APIs, Docker, Google Cloud Run, Cloudflare Workers, PostgreSQL, Supabase, Android, Git and GitHub Actions. HackerRank Gold in Java and SQL.</p> <!-- the main skills -->
+        <p><a href="https://www.linkedin.com/in/dhruvbisht">LinkedIn</a> · <a href="https://github.com/DhruvB-cloud">GitHub</a> · <a href="assets/Dhruv_Resume.pdf">Resume (PDF)</a></p> <!-- where to find more -->
+      </div></section>
+    </noscript>
 
     <!-- ================= HERO (the first big banner) ================= -->
     <section class="hero" id="home">

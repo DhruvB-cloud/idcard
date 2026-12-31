@@ -28,7 +28,7 @@ const SITE = {
     roles: ["Full Stack Developer", "Python & Java Developer", "Product-minded Engineer"],
     // The pitch under your name: what you were, what you are now, and the proof (6 apps)
     tagline: "3+ years as a Product Manager at a startup taught me what to build. Now I build it myself: " +
-             "I've built and shipped six apps end to end, four of them full stack with APIs and databases in the cloud."
+             "I've built and shipped six apps end to end, three of them full stack with APIs and databases in the cloud."
   },
 
   // ---------- "About me" paragraphs + the number counters beside them ----------
@@ -37,7 +37,7 @@ const SITE = {
     "<strong>Associate Product Manager at Mooments</strong>, I wrote API specifications, mapped system workflows and " +
     "worked daily with engineers to take features from idea to production.",
     "Working that close to engineering made me want to build, not just plan. Since then I've designed, coded and " +
-    "shipped <strong>six apps of my own</strong> in Python, Java and JavaScript, four of them full stack with cloud " +
+    "shipped <strong>six apps of my own</strong> in Python, Java and JavaScript, three of them full stack with cloud " +
     "backends and databases. My product background is my edge: I think about the user, the requirement and the " +
     "edge cases before I write the first line of code."
   ],
@@ -45,7 +45,7 @@ const SITE = {
   stats: [
     { value: 3,  suffix: "+", label: "Years in product at a tech startup" },   // "+" is added after the number
     { value: 6,  suffix: "",  label: "Apps designed, built and shipped end to end" },
-    { value: 43, suffix: "",  label: "Automated tests in FridgeChef" }
+    { value: 58, suffix: "",  label: "Automated tests in FridgeChef" }  // FridgeChef 5.0: 15 + 43 tests in tests/
   ],
 
   // ---------- Featured projects (the most important section for a career switcher) ----------
@@ -58,15 +58,15 @@ const SITE = {
     {
       name: "FridgeChef",
       tagline: "Tells you what you can cook from what's already in your fridge.",
-      highlight: "Flask API on Google Cloud Run · 43 automated tests · auto-built APK",
+      highlight: "Static recipe catalogue on GitHub Pages · 58 automated tests · auto-built APK",
       image: "assets/FridgeChef.jpg",
       built: [
         "Android app in <b>Python + Kivy</b>: fridge inventory with expiry dates, recipe matching for what you own, a cooking calendar and streaks.",
-        "<b>Flask REST API</b>, packaged with <b>Docker</b> and deployed on <b>Google Cloud Run</b>; the app falls back to an offline copy when the server can't be reached.",
+        "Recipes ship as a <b>static JSON catalogue on GitHub Pages</b>, rebuilt by a <b>GitHub Action</b> and checked by the app once a day. I retired the earlier Flask + Docker + Cloud Run API, because a per-request server costs money and can be abused.",
         "<b>GitHub Actions</b> pipeline that builds the Android APK and publishes releases automatically.",
-        "<b>43 automated tests</b> covering the recipe engine, database upgrades, streaks and the API."
+        "<b>58 automated tests</b> covering the recipe engine, input rules, database upgrades, streaks, suggestions and the recipe catalogue."
       ],
-      tags: ["Python", "Kivy", "Flask", "Docker", "Cloud Run", "GitHub Actions"],
+      tags: ["Python", "Kivy", "SQLite", "GitHub Actions", "GitHub Pages"],
       links: [
         { label: "View code", url: "https://github.com/DhruvB-cloud/FridgeChef" },
         { label: "Download the app", url: "https://app-hub.dhruvdoit.workers.dev" }
